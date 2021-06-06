@@ -12,3 +12,5 @@ To create a new server, click on the "+" button on the left sidebar.
 This will open up a new box, that looks like this:
 
 ![Prompt +]()
+
+Here, click on "Create My Own". It will then bring up the Community or personal server. It doesn't matter much, but for this tutorial, we will use the "Community" option. 
