@@ -3,5 +3,5 @@
 `6/6/2021`: CP-B1.1: Creating an account
 
 ## Upcoming
-* Setting up the server roles \
+* Setting up the server roles 
 * Setting up channels with permissions
