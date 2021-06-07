@@ -46,3 +46,7 @@ And there you go! You've just changed a setting in your server! Good job!
 You may also notice that in the "Overview" tab, there are options to change the name of the server, the server icon, the server location, and a few other things we will discuss in the following pages.
 
 ## That's it for now! Good job!
+
+[Previous CP: CP-B1.1](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.1--Creating-an-account)
+
+[Next CP: CP-B1.3]()
