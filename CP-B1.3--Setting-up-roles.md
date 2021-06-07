@@ -142,6 +142,5 @@ Just save and you're done! You've successfully setup automatic role giving! Cong
     - Giving roles when a user joins
     - Rearranging roles to make sure the bot works
 
-[Previous CP: CP-B1.2](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.2--Creating-a-server)
-
+[Previous CP: CP-B1.2](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.2--Creating-a-server) \
 [Nect CP: CP-B1.4 (To add)](https://github.com/Dot-Shwi/discord-masters/wiki/)
