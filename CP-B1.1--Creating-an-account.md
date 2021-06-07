@@ -16,3 +16,5 @@ Now it will prompt you for your name. Just enter your name and click the arrow b
 
 Now you have to check the "I'm not a robot" checkbox, once you do that, it will take you to discord's homepage. On the very top, there will be an "Add account" or verify account prompt. There, click on add now and enter your email. Then check your email for verification mail and you're done! That's all there is to creating a discord account!
 Good job!
+
+[Go the next CP: CP-B1.2](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.2--Creating-a-server)
