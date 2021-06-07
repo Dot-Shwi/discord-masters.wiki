@@ -49,4 +49,4 @@ You may also notice that in the "Overview" tab, there are options to change the 
 
 [Previous CP: CP-B1.1](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.1--Creating-an-account)
 
-[Next CP: CP-B1.3]()
+[Next CP: CP-B1.3](https://github.com/Dot-Shwi/discord-masters/wiki/CP-B1.3--Setting-up-roles)
